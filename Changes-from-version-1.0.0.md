@@ -183,6 +183,7 @@ Translators:
 ## Not in searxng but in searx
 
 * [9b5415ea](https://github.com/searx/searx/commit/9b5415ea2f68b05a9c17d335ef31001df3998355) - disable /stats page by default to prevent potential data leak
+* [6cd3bf37](https://github.com/searx/searx/commit/6cd3bf376fcfe43f112bcc20e0c67c2ab9eb1861) - activate pylint only for the tests 
 * searx[#2814](https://github.com/searxng/searxng/pull/2814)
 * some engines:
   * ask - searx[#2898](https://github.com/searxng/searxng/pull/2898)
