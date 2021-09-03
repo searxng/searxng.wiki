@@ -165,7 +165,15 @@ Last update of this document: 2021-09-02
 
 * [#230](https://github.com/searxng/searxng/pull/230) - Remove zh_Hant_TW translation - @dalf ✨
 * [#282](https://github.com/searxng/searxng/pull/282) [#274](https://github.com/searxng/searxng/pull/274) [#265](https://github.com/searxng/searxng/pull/265) [#262](https://github.com/searxng/searxng/pull/262) - Update translations - @searxng-bot ✨
-  see https://github.com/searxng/searxng/commits/translations ✨
+
+see https://github.com/searxng/searxng/commits/translations ✨
+
+Translators:
+* @comradekingu
+* @MadTooth
+* @return42
+* @gnu-ewm
+* @dalf
 
 ## Misc
 
