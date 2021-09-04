@@ -4,7 +4,7 @@ This document is produced using:
 
 It may contains some errors.
 
-Last update of this document: 2021-09-02
+Last update of this document: 2021-09-04
 
 ---
 
@@ -13,37 +13,39 @@ Last update of this document: 2021-09-02
 ## Engine updates
 
 * ahmia ( [#211](https://github.com/searxng/searxng/pull/211) ) - @MarcAbonce
-* artic ( [#14](https://github.com/searxng/searxng/pull/14) ) - @habsinn(searx[#2665](https://github.com/searxng/searxng/pull/2665))
-* brave ( [#179](https://github.com/searxng/searxng/pull/179) [#196](https://github.com/searxng/searxng/pull/196) ) - @kaonashi696(searx[#2857](https://github.com/searxng/searxng/pull/2857))
-* core ( [#16](https://github.com/searxng/searxng/pull/16) ) -  @marc-cenon(searx[#2688](https://github.com/searxng/searxng/pull/2688))
-* docker_hub ( [#117](https://github.com/searxng/searxng/pull/117) ) -  @SuperSonicHub1(searx[#2543](https://github.com/searxng/searxng/pull/2543))
+* artic ( [#14](https://github.com/searxng/searxng/pull/14) ) - @habsinn([searx#2665](https://github.com/searx/searx/pull/2665))
+* azlyrics ( [#287](https://github.com/searxng/searxng/pull/287) ) - @allendema([searx#2955](https://github.com/searx/searx/pull/2955))
+* brave ( [#179](https://github.com/searxng/searxng/pull/179) [#196](https://github.com/searxng/searxng/pull/196) [#288](https://github.com/searxng/searxng/pull/288) ) - @kaonashi696([searx#2857](https://github.com/searx/searx/pull/2857)) @allendema
+* core ( [#16](https://github.com/searxng/searxng/pull/16) ) -  @marc-cenon([searx#2688](https://github.com/searx/searx/pull/2688))
+* docker_hub ( [#117](https://github.com/searxng/searxng/pull/117) ) -  @SuperSonicHub1([searx#2543](https://github.com/searx/searx/pull/2543))
 * ~dogpile~ ( [#203](https://github.com/searxng/searxng/pull/203) ) - @return42
 * google ( [#267](https://github.com/searxng/searxng/pull/267) [#205](https://github.com/searxng/searxng/pull/205) [#177](https://github.com/searxng/searxng/pull/177) [#165](https://github.com/searxng/searxng/pull/165) [#160](https://github.com/searxng/searxng/pull/160) [#134](https://github.com/searxng/searxng/pull/134) ) - @return42 @unixfox @kvch @dalf
 * google_images ( [#200](https://github.com/searxng/searxng/pull/200) [#165](https://github.com/searxng/searxng/pull/165) [#134](https://github.com/searxng/searxng/pull/134) ) - @unixfox @return42
 * google_news ( [#165](https://github.com/searxng/searxng/pull/165) [#156](https://github.com/searxng/searxng/pull/156) [#134](https://github.com/searxng/searxng/pull/134) ) - @return42
 * google_scholar ( [#134](https://github.com/searxng/searxng/pull/134) ) - @dalf
 * google_videos ( [#165](https://github.com/searxng/searxng/pull/165) [#134](https://github.com/searxng/searxng/pull/134) ) - @return42
-* gpodder ( [#198](https://github.com/searxng/searxng/pull/198) ) - @allendema(searx[#2885](https://github.com/searxng/searxng/pull/2885)) @return42
-* mankier ( [#111](https://github.com/searxng/searxng/pull/111) [#118](https://github.com/searxng/searxng/pull/118) ) - @jordemort(searx[#2829](https://github.com/searxng/searxng/pull/2829), searx#a881e74) @return42
-* metasearch ( [#108](https://github.com/searxng/searxng/pull/108) ) - searx[#2822](https://github.com/searxng/searxng/pull/2822) - @allendema
-* mongodb ( [#207](https://github.com/searxng/searxng/pull/207) ) - searx@198aad4 - @asciimoo 
+* gpodder ( [#198](https://github.com/searxng/searxng/pull/198) ) - @allendema([searx#2885](https://github.com/searx/searx/pull/2885)) @return42
+* invidious ( [#286](https://github.com/searxng/searxng/pull/286) ) - @allendema([searx#2959](https://github.com/searx/searx/pull/2959))
+* mankier ( [#111](https://github.com/searxng/searxng/pull/111) [#118](https://github.com/searxng/searxng/pull/118) ) - @jordemort([searx#2829](https://github.com/searx/searx/pull/2829), searx#a881e74) @return42
+* metasearch ( [#108](https://github.com/searxng/searxng/pull/108) ) - @allendema([searx#2822](https://github.com/searx/searx/pull/2822))
+* mongodb ( [#207](https://github.com/searxng/searxng/pull/207) ) - @asciimoo([searx@198aad4](https://github.com/searx/searx/commit/198aad4))
 * mysql_server ( [#109](https://github.com/searxng/searxng/pull/109) ) - @kvch
 * not_evil ( [#211](https://github.com/searxng/searxng/pull/211) ) - @MarcAbonce
 * openstreetmap ( [#90](https://github.com/searxng/searxng/pull/90) [#113](https://github.com/searxng/searxng/pull/113) ) - significant changes - @dalf ✨
 * packagist ( [#275](https://github.com/searxng/searxng/pull/275) ) - @koelle25
 * peertube ( [#221](https://github.com/searxng/searxng/pull/221) [#131](https://github.com/searxng/searxng/pull/131) ) - @dalf
-* pypi ( [#112](https://github.com/searxng/searxng/pull/112) ) - @jordemort (searx[#2830](https://github.com/searxng/searxng/pull/2830)) @return42
+* pypi ( [#112](https://github.com/searxng/searxng/pull/112) ) - @jordemort ([searx#2830](https://github.com/searx/searx/pull/2830)) @return42
 * postgresql ( [#109](https://github.com/searxng/searxng/pull/109) ) - @kvch
-* qwant ( [#223](https://github.com/searxng/searxng/pull/223) [#206](https://github.com/searxng/searxng/pull/206) [#204](https://github.com/searxng/searxng/pull/204) [#52](https://github.com/searxng/searxng/pull/52) ) - @return42 @MarcAbonce (searx[#2799](https://github.com/searxng/searxng/pull/2799)) ✨
+* qwant ( [#223](https://github.com/searxng/searxng/pull/223) [#206](https://github.com/searxng/searxng/pull/206) [#204](https://github.com/searxng/searxng/pull/204) [#52](https://github.com/searxng/searxng/pull/52) ) - @return42 @MarcAbonce ([searx#2799](https://github.com/searx/searx/pull/2799)) ✨
 * redis_server ( [#124](https://github.com/searxng/searxng/pull/124) ) - @asciimoo
-* seznam ( [#227](https://github.com/searxng/searxng/pull/227) ) - @dudik(searx[#2905](https://github.com/searxng/searxng/pull/2905))
-* solidtorrents ( [#42](https://github.com/searxng/searxng/pull/42) ) - @mikeri(searx[#2786](https://github.com/searxng/searxng/pull/2786))
-* springer ( [#15](https://github.com/searxng/searxng/pull/15) ) - @pchg(searx[#2663](https://github.com/searxng/searxng/pull/2663))
-* sqlite ( [#103](https://github.com/searxng/searxng/pull/103) ) - @dalf @kvch (searx[#8](https://github.com/searxng/searxng/pull/8)e90a214ce5cf)
+* seznam ( [#227](https://github.com/searxng/searxng/pull/227) ) - @dudik([searx#2905](https://github.com/searxng/searxng/pull/2905))
+* solidtorrents ( [#42](https://github.com/searxng/searxng/pull/42) ) - @mikeri([searx#2786](https://github.com/searxng/searxng/pull/2786))
+* springer ( [#15](https://github.com/searxng/searxng/pull/15) ) - @pchg([searx#2663](https://github.com/searxng/searxng/pull/2663))
+* sqlite ( [#103](https://github.com/searxng/searxng/pull/103) ) - @dalf @kvch ([searx#8e90a214ce5cf60e0640e2ba812fa432d7bdef2f](https://github.com/searx/searx/commit/8e90a214ce5cf60e0640e2ba812fa432d7bdef2f))
 * unsplash ( [#96](https://github.com/searxng/searxng/pull/96) ) - @return42
-* whaleSlide ( [#178](https://github.com/searxng/searxng/pull/178) ) - @allendema(searx[#2861](https://github.com/searxng/searxng/pull/2861)) @return42
-* wikimini ( [#107](https://github.com/searxng/searxng/pull/107) ) @CrocodileCroco(searx[#2819](https://github.com/searxng/searxng/pull/2819)) @return42
-* woxikon ( [#197](https://github.com/searxng/searxng/pull/197) ) - @allendema(searx[#2883](https://github.com/searxng/searxng/pull/2883)) @return42
+* whaleSlide ( [#178](https://github.com/searxng/searxng/pull/178) ) - @allendema([searx#2861](https://github.com/searx/searx/pull/2861)) @return42
+* wikimini ( [#107](https://github.com/searxng/searxng/pull/107) ) @CrocodileCroco([searx#2819](https://github.com/searx/searx/pull/2819)) @return42
+* woxikon ( [#197](https://github.com/searxng/searxng/pull/197) ) - @allendema([searx#2883](https://github.com/searx/searx/pull/2883)) @return42
 * xpath ( [#92](https://github.com/searxng/searxng/pull/92) [#83](https://github.com/searxng/searxng/pull/83) ) - @return42
 * youtube_noapi ( [#10](https://github.com/searxng/searxng/pull/10) ) - @return42
 
@@ -99,6 +101,7 @@ Last update of this document: 2021-09-02
 
 ## Fixes
 
+* [#285](https://github.com/searxng/searxng/pull/285) - typo in searx.webadapter.parse_lang ✨
 * [#259](https://github.com/searxng/searxng/pull/259) - `searx.search.checker.get_result()` always return a dict - @dalf ✨
 * [#220](https://github.com/searxng/searxng/pull/220) - `/preferences`: remove the empty engine category "social medias"(it is "social media") - @dalf ✨
 * [#180](https://github.com/searxng/searxng/pull/180) [#167](https://github.com/searxng/searxng/pull/167) - decoding of saved preferences in the URL - @return42
@@ -130,6 +133,7 @@ Last update of this document: 2021-09-02
 * [#258](https://github.com/searxng/searxng/pull/258) - plugins: minor change - @dalf ✨
 * [#33](https://github.com/searxng/searxng/pull/33) - removed deprecated files - @dalf ✨
 * [#169](https://github.com/searxng/searxng/pull/169) - tidy up ignore lists .gitignore & .dockerignore - @return42 ✨
+* [#281](https://github.com/searxng/searxng/pull/281) - move test code from searx directory to tests ✨
 
 ## Lint
 
@@ -184,10 +188,10 @@ Translators:
 
 * [9b5415ea](https://github.com/searx/searx/commit/9b5415ea2f68b05a9c17d335ef31001df3998355) - disable /stats page by default to prevent potential data leak
 * [6cd3bf37](https://github.com/searx/searx/commit/6cd3bf376fcfe43f112bcc20e0c67c2ab9eb1861) - activate pylint only for the tests 
-* searx[#2814](https://github.com/searxng/searxng/pull/2814)
+* [searx#2814](https://github.com/searx/searx/pull/2814)
 * hostname_replace plugin [#2724](https://github.com/searx/searx/pull/2724)
 * some engines:
-  * ask - searx[#2898](https://github.com/searxng/searxng/pull/2898)
-  * kaufland - searx[#2915](https://github.com/searxng/searxng/pull/2915)
-  * libgen : pagination - searx[#2887](https://github.com/searxng/searxng/pull/2887)
-  * petalsearch - searx[#2897](https://github.com/searxng/searxng/pull/2897) searx[#2932](https://github.com/searxng/searxng/pull/2932)
+  * ask - [searx#2898](https://github.com/searx/searx/pull/2898)
+  * kaufland - [searx#2915](https://github.com/searx/searx/pull/2915)
+  * libgen : pagination - [searx#2887](https://github.com/searx/searx/pull/2887)
+  * petalsearch - [searx#2897](https://github.com/searx/searx/pull/2897) [searx#2932](https://github.com/searx/searx/pull/2932)
