@@ -4,7 +4,7 @@ This document is produced using:
 
 It may contains some errors.
 
-Last update of this document: 2021-09-04
+Last update of this document: 2021-09-06
 
 ---
 
@@ -84,6 +84,7 @@ Last update of this document: 2021-09-04
 * [#276](https://github.com/searxng/searxng/pull/276) - [simple theme] bug fixes @dalf ✨
 * [#41](https://github.com/searxng/searxng/pull/41) - fix various theme issues - @return42 ✨
 * [#235](https://github.com/searxng/searxng/pull/235) - dependabot.yml: check npm packages - @dalf ✨
+* [#292](https://github.com/searxng/searxng/pull/292) - make HTML templates more CSP compliant - @return42 ✨
 
 ## Docker
 
