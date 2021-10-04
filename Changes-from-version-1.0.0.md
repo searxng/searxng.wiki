@@ -31,7 +31,7 @@ Last update of this document: 2021-09-06
 * mongodb ( [#207](https://github.com/searxng/searxng/pull/207) ) - @asciimoo([searx@198aad4](https://github.com/searx/searx/commit/198aad4))
 * mysql_server ( [#109](https://github.com/searxng/searxng/pull/109) ) - @kvch
 * not_evil ( [#211](https://github.com/searxng/searxng/pull/211) ) - @MarcAbonce
-* openstreetmap ( [#90](https://github.com/searxng/searxng/pull/90) [#113](https://github.com/searxng/searxng/pull/113) ) - significant changes - @dalf ✨
+* openstreetmap ( [#90](https://github.com/searxng/searxng/pull/90) [#113](https://github.com/searxng/searxng/pull/113) ) - significant changes - @dalf
 * packagist ( [#275](https://github.com/searxng/searxng/pull/275) ) - @koelle25
 * peertube ( [#221](https://github.com/searxng/searxng/pull/221) [#131](https://github.com/searxng/searxng/pull/131) ) - @dalf
 * pypi ( [#112](https://github.com/searxng/searxng/pull/112) ) - @jordemort ([searx#2830](https://github.com/searx/searx/pull/2830)) @return42
