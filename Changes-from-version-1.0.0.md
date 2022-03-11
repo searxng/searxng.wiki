@@ -1,3 +1,6 @@
+⚠️ Warning: this list has not been updated for a long time.
+Please see [the list of merged pull requests](https://github.com/searxng/searxng/pulls?page=1&q=is%3Apr+is%3Aclosed+-label%3Atranslation+-label%3Adependencies+-label%3Adata)
+
 This document is produced using:
 * https://gist.github.com/dalf/d4466f11f0599bb3dbd4cc7494b91023
 * manual review
